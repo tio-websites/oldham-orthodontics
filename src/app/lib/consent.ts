@@ -43,6 +43,6 @@ function gtag(){dataLayer.push(arguments);}
     wait_for_update: 500
   });
   gtag('set', 'url_passthrough', true);
-  gtag('set', 'ads_data_redaction', true);
+  gtag('set', 'ads_data_redaction', false);
   window.__OLDHAM_CONSENT__ = ok ? 'accepted' : off ? 'deny_all' : (c === 'declined' || c === 'deny') ? 'declined' : undefined;
 })();`;
